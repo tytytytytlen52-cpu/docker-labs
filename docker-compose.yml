@@ -1,0 +1,14 @@
+services:
+  redroid:
+    image: redroid/redroid:12.0.0_64only-latest
+    container_name: android_test
+    privileged: true
+    volumes:
+      - ./data:/data
+    ports:
+      - "5555:5555"
+    command:
+      - androidboot.redroid_width=1080
+      - androidboot.redroid_height=1920
+      - androidboot.redroid_dpi=480
+      - androidboot.redroid_gpu_mode=auto
